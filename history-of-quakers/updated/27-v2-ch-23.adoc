@@ -76,7 +76,7 @@ Therefore an address was drawn up by the said assembly, which was as follows:
 --
 
 [.letter-heading]
-To Quean Anne, over England, etc.
+To Queen Anne, over England, etc.
 
 [.offset]
 The humble and thankful acknowledgment of the people commonly called Quakers,
@@ -455,7 +455,7 @@ And baptism was as much a Jewish ceremony as circumcision; for,
 according to the account of Maimonides,^
 footnote:[Moses ben Maimon, commonly known as Maimonides,
 was a well known Jewish philosopher of the Middle Ages.
-See Vid. John Leusdcn Philog. Hebrseo-mixt, Dissertat. xxi. de Proselyt. Sect. 1. pag. mihi 144.]
+See John Leusden, __Philologus Hebraeo-Mixtus__, dissertation XXI, section 1, p. 144.]
 a Gentile who desired to be received into the covenant of the Jews,
 had to be baptized as well as circumcised, whereby he became a proselyte.
 From which it evidently appears that baptism did not replace circumcision,
