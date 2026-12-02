@@ -292,9 +292,9 @@ G+++.+++ Keith then resuming the discourse, answered J. Ives`'s question thus:
 "`I prove that the dead body of Jesus was called Christ, from the words of Mary,
 '`Where have you laid Him?`' For she had just before called
 the body her '`Lord.`' Likewise the angel said to her,
-"`See the place where the Lord lay.`"
+'`See the place where the Lord lay.`'
 And the fact that He was Jesus Christ even before He took flesh,
-I prove from the saying of the apostle, "`God, who created all things by Jesus Christ.`"^
+I prove from the saying of the apostle, '`God, who created all things by Jesus Christ.`'`"^
 footnote:[Ephesians 3:9]
 
 Then T. Hicks said, "`I will prove the Quakers to be no Christians.`"
@@ -317,7 +317,7 @@ they would not have crucified Him.`'`"
 W+++.+++ Penn enlarging a little more on this subject, said also,
 that seeing and knowing in Scriptures are sometimes equivalent.
 And G. Keith added, "`Christ said, '`He who has seen Me,
-has seen the Father;`" but no wicked man has seen the Father,
+has seen the Father;`' but no wicked man has seen the Father,
 and therefore no wicked man has truly seen Christ, as such.`"
 Ives and his companions scoffed at this distinction,
 but the Quakers affirmed that all who saw Jesus as the carpenter`'s son,
@@ -532,7 +532,7 @@ under the grievous pains they suffered in their body.
 And it was judged by many a very remarkable case, that one Christopher Glin,
 priest at Burford, who had acted with a very indiscreet zeal against the Quakers,
 having about the year 1663 read his text in the pulpit,
-and then intending to read his sermon, was all of the sudden struck with blindness,
+and then intending to read his sermon, was all of a sudden struck with blindness,
 and continued blind until he died.
 But none of the persecutors seemed to take notice, or to regard such instances;
 but rather let their rage loose against the Quakers; who, despite all that,
@@ -834,7 +834,7 @@ and therefore cannot break the command of Christ which forbids us to swear at al
 But, to render just and lawful allegiance to the king, we do not deny or refuse.`"
 And persisting in their refusal to swear, they were committed to prison.
 The next day, one Walter Rogers, a clergyman, walking by the Quakers`' meetinghouse,
-and observing how it was broken, said to some to some of the youth,
+and observing how it was broken, said to some of the youth,
 that they were very good boys, and had done their work better than he thought they had.
 
 At one of the quarter-sessions in Nottingham, one John Sayton appeared, who,
@@ -971,14 +971,14 @@ as a thing whereby the "`safety of the island might be much hazarded,`"
 yet the outcome shows that this was not at all the issue,
 but that it was endeavored to deprive the Quakers of their due liberty.
 
-This year Robert Barclay wrote a letter to the Herr Adrian Pacts,
+This year Robert Barclay wrote a letter to the Herr Adrian Paets,
 with whom he had some discourse when the said Herr returned from Spain,
 where he had been ambassador for the States of the United Provinces.
-Herr Pacts, having a strange opinion of the doctrine of the Quakers,
+Herr Paets, having a strange opinion of the doctrine of the Quakers,
 had a good while ago written a letter^
-footnote:[To be found in the book called [.book-title]#Prastantium ac
-eruditorum virorum Epistole Eccksiastique & Theologica.
-Amatelodami apud Franciscum Halman.# 1704]
+footnote:[To be found in the book called [.book-title]#Praestantium ac
+eruditorum virorum Epistolae Ecclesiasticae & Theologicae.
+Amstelodami apud Franciscum Halma.# 1704]
 to Christian Hartzoeker, at Rotterdam, about their doctrine;
 and having afterwards discoursed with Barclay concerning
 the inward and immediate revelation of the Spirit of God,
@@ -986,7 +986,7 @@ this induced Barclay to write a letter to the aforementioned
 Herr on the subject in Latin,
 wherein he made a larger reply to his arguments than he had done in person.
 This letter being sent over from Scotland to Holland,
-was delivered by Benjamin Furly at Rotterdam, to the said Herr Pacts,
+was delivered by Benjamin Furly at Rotterdam, to the said Herr Paets,
 with a desire that he might be pleased to return an answer to it,
 which he promised he would do.
 But he continuing deficient in the case,
@@ -994,7 +994,7 @@ Furly at last published the said letter in print,
 but without mentioning the name of him to whom it was written,
 only that it was addressed to _Cuidam legato_ +++[+++in English: To a certain ambassador.]
 
-In this letter was set down first the objection of Herr Pacts, namely,
+In this letter was set down first the objection of Herr Paets, namely,
 that since the being and substance of the Christian
 religion consists in the knowledge of,
 and faith concerning, the birth, life, death, resurrection,
@@ -1014,17 +1014,17 @@ or that the whole is greater than the part.
 And since it might without absurdity be said that God cannot
 make a contingent truth to become a necessary truth;
 neither can contingent truths or matters of fact
-be revealed except trough the outward senses,
+be revealed except through the outward senses,
 the conclusion drawn from there was that men are not obliged to believe
 that God produces any revelation in the soul concerning matter of fact,
 unless He also add some miracles that are obvious to the outward senses,
 by which the soul may ascertain that the revelation undoubtedly comes from God.
 
 All of this was treated at length by Barclay, as may be seen in the following letter;
-and several years afterwards, when the Herr Pacts was at London,
+and several years afterwards, when the Herr Paets was at London,
 being one of the commissioners for the Dutch East India company,
 Barclay spoke with him again, and so represented the matter,
-that Pacts readily yielded that he had been mistaken in his notion of the Quakers;
+that Paets readily yielded that he had been mistaken in his notion of the Quakers;
 for he found they could make a reasonable plea for the foundation of their religion.
 Thereupon R. Barclay translated the said letter into English as follows:
 
@@ -1081,7 +1081,7 @@ or that the whole is greater than the part.
 And since it might without absurdity be said that God cannot
 make a contingent truth to become a necessary truth;
 neither can contingent truths or matters of fact
-be revealed except trough the outward senses,
+be revealed except through the outward senses,
 so men are not obliged to believe that God produces
 any revelation in the soul concerning matter of fact,
 unless He also add some miracles that are obvious to the outward senses,
@@ -1239,7 +1239,7 @@ These things being thus premised, I now proceed to a direct answer.
 As for what you have said,
 that God cannot make a contingent truth to become a necessary truth, I agree.
 However, when any contingent truth is manifest to us by the immediate revelation of God,
-there is in this two things to be considered; namely,
+there are in this two things to be considered; namely,
 the thing revealed (which is contingent), and the revelation itself.
 And upon the supposition that it is indeed a divine revelation,
 then it is no contingent truth, but a most necessary truth.
@@ -1335,7 +1335,7 @@ in wicked men from the sense of God`'s wrath,
 which very much vexes and torments their minds;
 and nevertheless this grief has no natural idea in us.
 For oftentimes wicked men do not feel this sorrow, and God is, as it were, silent,
-while the wicked continue in sin, as in Psalm 1.
+while the wicked continue in sin, as in Psalm 50.
 
 All of which most clearly demonstrates,
 that there are in men supernatural ideas of supernatural things;
@@ -1499,7 +1499,7 @@ of which we cannot infallibly judge by the outward senses,
 which only discern what is outward.
 There is a necessity, therefore, to have recourse to some other means of certainty.
 
-From all which which it does appear, how fallacious and weak this argument is.
+From all which it does appear, how fallacious and weak this argument is.
 But thanks be unto God,
 who would not have our faith be built upon so uncertain and doubtful a foundation.
 And whoever has known true faith,

@@ -279,7 +279,7 @@ took session again in that assembly; and these caused sir George Booth,
 who was confined to the Tower for having carried on a design to restore Charles Stuart,
 to be set at liberty.
 Neither was the city of London in a condition to oppose Monck,
-for he caused and doors of the city gates and the posts to be pulled down;
+for he caused the doors of the city gates and the posts to be pulled down;
 and the royalists had now become so bold that they printed a list of the
 names of the judges that had condemned king Charles the First to death.
 Some of these men were secured, while others fled away.
@@ -392,7 +392,7 @@ and all was quiet.
 
 But in other places, about this time, things were not so quiet; for the soldiers,
 under general Monck`'s command, were often very rude in disturbing their meetings.
-But when complaint was made to him, who was then at Westminister,
+But when complaint was made to him, who was then at Westminster,
 he showed that he would not countenance such wickedness, and in this respect,
 did better than several other generals had done, for he gave forth the following order.
 
@@ -689,7 +689,7 @@ whereupon the following order was made:
 --
 
 [.signed-section-context-open]
-Thursday, October 30th, 1660.
+Thursday, August 30th, 1660.
 
 Ordered that George Fox and Robert Grassingham,
 who by virtue of a former order of this house,
@@ -1272,7 +1272,7 @@ The chief ground of his accusation, as is stated in his pass +++[+++which was sh
 was, that he denied to take the oath of allegiance and supremacy;
 and so because for conscience sake we cannot swear,
 but have learned obedience to the doctrine of Christ, which says,
-"`Swear not all;`" hereby an occasion is taken against us to persecute us.
+"`Swear not at all;`" hereby an occasion is taken against us to persecute us.
 And it is well known that we have not sworn for any, nor against any,
 but have kept to the truth, and our yes has been yes, and our no, no, in all things,
 which is more than the oath of those that are out of the truth.
@@ -1436,8 +1436,9 @@ Then one of the lords asked, "`Why do you meet together,
 seeing every one of you have the church in yourselves?`"
 
 [.discourse-part]
-__R+++.+++ Hubberthorn:__ According as it is written in the Scriptures, the church is in God, Thes.
-1:1 And they that feared the Lord, did meet often together in the fear of the Lord;
+__R+++.+++ Hubberthorn:__ According as it is written in the Scriptures,
+the church is in God, 1 Thess. 1:1.
+And they that feared the Lord, did meet often together in the fear of the Lord;
 and to us it is profitable,
 and herein we are edified and strengthened in the life of Truth.
 
@@ -1788,7 +1789,7 @@ answered only by shaking his head.
 Now though many of the Quakers, as has been said, were released from prison,
 yet they suffered exceedingly in their religious assemblies.
 Once a company of Irishmen came to Pall-Mall when G. Fox was there,
-but the meeting had already broke up, and George had gone up into his chamber.
+but the meeting had already broken up, and George had gone up into his chamber.
 But hearing one of those rude persons, who was a colonel,
 say he would "`kill all the Quakers,`" G. Fox came down and told him,
 "`The law said an eye for an eye, and a tooth for a tooth;
@@ -1993,7 +1994,7 @@ Elizabeth, was to be installed as the Catholic head of state.]
 To suppress therefore these malicious people, and for the better discovering of them,
 in the third year of that king`'s reign, an act was made,
 in which was contained the following oath,
-which was to be taken by papist noncomformists:
+which was to be taken by papist nonconformists:
 
 [quote]
 ____
@@ -2052,7 +2053,7 @@ footnote:[Premunire was a legal judgment designed to disenfranchise
 those who refused to formally swear allegiance to the king of England.
 Those under a sentence of _premunire_ were considered traitors to their country.
 They lost all rights to property and possessions,
-were removed from under the kings protection, and were often imprisoned for life.]
+were removed from under the king`'s protection, and were often imprisoned for life.]
 and how grievously many Quakers have been oppressed on this account is not easily conveyed,
 yet I will give some instances in what follows.
 Other severe laws for persecution have been made since,
@@ -2103,7 +2104,7 @@ We all know, how He called us by His grace,
 and turned our hearts from the vanities and evil ways of this world,
 and sanctified us by His word, and put His image upon us, and called us by His name,
 and redeemed us unto Himself,
-and gave us the testimony of His holy Spirit in our own hearts,
+and gave us the testimony of His Holy Spirit in our own hearts,
 that we should be His people, and He should be our God.
 He taught us, and instructed us, and fed us, and gave us peace and rest in Himself,
 and freed us from the bondage of sin and corruption, and from His terror because of sin.
