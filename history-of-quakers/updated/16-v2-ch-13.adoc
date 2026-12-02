@@ -103,7 +103,7 @@ was sent to prison by the special order of alderman Richard Brown.
 And since mention will be made several times in this work of Richard Brown,
 it gives me occasion to say something of what kind of man he was.
 In the time of Cromwell he had been very fierce against the royalists,
-especially at Abington, not far from Oxford;
+especially at Abingdon, not far from Oxford;
 for this error he endeavored now to make compensation
 by violently persecuting the harmless Quakers.
 He was a handsome man, and could commit cruelty with a smiling countenance;
@@ -752,7 +752,7 @@ this was incongruous;
 for that service book was not yet printed until several
 weeks after the said 29th of June;
 so that they could not be charged with neglecting
-to hear that which could not be be heard anywhere.
+to hear that which could not be heard anywhere.
 This puzzled the court not a little,
 and other pinching reasons were also given by the prisoners,
 some of whom were men of learning;
@@ -1171,8 +1171,8 @@ and all this by your not answering guilty, or not guilty.
 If you plead not guilty, you may be heard.
 
 [.discourse-part]
-__J+++.+++ Crook:__ It is recorded in the statutes of the 28 Edw. 3. and 3,
-and 42 Edw. 3. and 3. in these words.
+__J+++.+++ Crook:__ It is recorded in the statutes of 28 Edw. III, chapter 3,
+and 42 Edw. III, chapter 3, in these words:
 "`No man is to be taken, or imprisoned, or made to answer,
 without presentation before justices, or matter of record, or by due process,
 according to the old law of the land.
@@ -1274,7 +1274,7 @@ but you must first answer guilty, or not guilty.
 __J+++.+++ Crook:__ How can I help myself after you have outlawed me by premunire?
 Therefore, let a proclamation be made in the court that I was brought here by force,
 and let me first be cleared by proclamation, as you ought to do;
-for you are __discernere per legem, quid sit juslum,__ +++[+++in English:
+for you are __discernere per legem, quid sit justum,__ +++[+++in English:
 __to determine justice by way of law,__]
 and not to do what seems good in your own eyes.
 
@@ -1884,7 +1884,7 @@ This caused some commotion,
 and it was not without good reason that an ancient and grave citizen,
 having seen the prisoners thus crowded up,
 said "`This is enough to breed an infection among them.`"
-And this having been told to Sir Willam Turner, one of the sheriffs of London,
+And this having been told to Sir William Turner, one of the sheriffs of London,
 he came into Newgate,
 and bid the turnkey to bring down the said prisoners to him in the press-yard,
 and then ordered they should return to Bridewell where they had been before.

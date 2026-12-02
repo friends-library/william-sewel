@@ -197,7 +197,7 @@ told him this well-known Latin verse:
 
 [verse]
 ____
-"`Turpa est doctori cum culpa redarguit ipsum.`"
+"`Turpe est doctori cum culpa redarguit ipsum.`"
 
 +++[+++In English: It is shameful to blame others for the things you do yourself.]
 ____
@@ -292,7 +292,7 @@ And returning in half an hour, they delivered the following verdict in writing:
 We, the jurors hereafter named,
 do find William Penn to be guilty of speaking or preaching to an assembly,
 met together in Gracechurch-street, the 14th of August last, 1670;
-and that Willam Mead is not guilty of the said indictment.
+and that William Mead is not guilty of the said indictment.
 
 [.signed-section-signature]
 Foreman Thomas Veer, Charles Milson, Edward Bushel, Gregory Walklet, John Hammond,
@@ -387,7 +387,7 @@ To this the recorder answered, "`It cannot be a verdict,
 because you are indicted for a conspiracy.
 One cannot be found guilty, and not the other.
 This cannot be a verdict.`"
-This made Penn say, "`If '`not guilty`' cannot a verdict,
+This made Penn say, "`If '`not guilty`' cannot be a verdict,
 then you make both the jury and Magna Charta a mere nose-of-wax.^
 footnote:[As mentioned in chapter 13,
 the expression "`nose-of-wax`" refers to a person or thing that
@@ -784,7 +784,7 @@ that above twenty persons were wounded and sorely bruised.
 Indeed, so desperately wicked were these mischievous fellows,
 that a party of horsemen attempted to ride over these harmless people; but the horses,
 being more merciful than the riders, and not going forward, they turned them,
-and by curbing and reigning them backward, strove to do whatever mischief they could.
+and by curbing and reining them backward, strove to do whatever mischief they could.
 On the 2nd of October these peaceable people being kept out of their meeting-place,
 there came a party of footmen,
 and a party of horsemen who abused them no less violently than the week before;
@@ -805,8 +805,8 @@ the soldiers forced open the doors, hauled them into the street again,
 and plucked off their hats that they might strike them on their bare heads;
 insomuch that many had their heads grievously broken open.
 Some troopers also tore the women`'s clothes off their backs,
-and hauled them through the mire by their horse sides.
-Some of the foot soldier`'s put their hands in a
+and hauled them through the mire by their horses`' sides.
+Some of the foot soldiers put their hands in a
 most shameful manner under the women`'s coats;
 and one soldier went as far as to strike two times a woman
 that was big with child with his musket on the belly,
@@ -832,7 +832,7 @@ that they might then have excuse to imbrue
 their hands in the blood of these sufferers,
 and so have had their lives and goods for a prey.
 It was therefore thought convenient to acquaint the
-king and his counsel with this barbarous cruelty;
+king and his council with this barbarous cruelty;
 which had such an effect, that some stop was made to these excessive cruelties,
 though their abuses did not altogether cease.
 
@@ -880,7 +880,7 @@ And, O Lord God!
 Establish and set up verity, and preserve it in the land;
 and bring down in the land all debauchery, vice, whoredom, and fornication;
 and this rapine spirit, which causes and leads people to have no esteem of you, O God,
-nor or their souls or bodies, nor of Christianity, modesty, or humanity.
+nor of their souls or bodies, nor of Christianity, modesty, or humanity.
 
 And, O Lord,
 put it in the magistrates`' hearts to bring down all this ungodliness and violence,
@@ -1196,7 +1196,7 @@ and the Lamb forever!`"
 Thus Halhead ended his speech, and Lambert, who had heard him with good satisfaction,
 desired him to sit down, which Halhead did.
 Lambert then called for beer, and gave him some drink; after which he said to him,
-"`Friend, I do believe you speaks to me in love, and so I take it in love.`"
+"`Friend, I do believe you speak to me in love, and so I take it in love.`"
 And then he asked him if he was at the battle of Dunbar?
 To which Halhead having answered "`No;`" he further asked,
 "`How do you know what great danger we were in at that time?`"
@@ -1483,7 +1483,7 @@ and said the heavens are not clean in His sight.`"
 "`That is a mistake,`" said G. Fox, "`for it was not Job who said so, but Eliphaz,
 who contended against Job.`"
 "`Well,`" said the priest, "`but what do you say of that Scripture,
-'`the justest man that is, sins seven times a day`'? "`There is,`" answered G. Fox,
+'`the justest man that is, sins seven times a day`'?`" "`There is,`" answered G. Fox,
 "`no such scripture.`"
 So the priest was silent, and this conference was broken off.
 I have related thus much to show that G. Fox was not such a simple
