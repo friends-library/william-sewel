@@ -76,7 +76,7 @@ Brother Pitman and Brother Shewel,
 I am at this time surprised with a holy passion;
 and though Jonah could not say concerning the gourd, that he did well to be angry; yet,
 if my experience in the word of the Lord doth not deceive, I can truly say,
-I do well to be angry with you; whom I have had a godly jealously of all along,
+I do well to be angry with you; whom I have had a godly jealousy of all along,
 viz. That you would be as easily persuaded to part with, as unwilling to suffer for,
 your spiritual liberties.
 Oh my brethren!
@@ -125,7 +125,7 @@ Your companion in tribulation,
 Jer. Ives.
 
 [.signed-section-context-close]
-Jan.14, 1660.
+Jan. 14, 1660.
 
 [.postscript]
 ====
@@ -210,7 +210,7 @@ For when any one truly abides in the fear of God, he dares not,
 against the convictions of his conscience, transgress the Divine commandments,
 and seek evasions to avoid the stress thereof: for certainly God will not be mocked.
 Could our Saviour have spoken in more plain and express terms than he did, when he said,
-"`Swear not at all?`"
+"`Swear not at all`"?
 And yet what cunning devices have been invented by those who boast of the name of Christians,
 to enervate the force of these express words.
 It is not a proper place here to refute their reasons;
@@ -658,7 +658,7 @@ G+++.+++ Whitehead resumed,
 How is it with thy soul?
 Dost not thou find some ease?`"
 "`I hope I do,`" answered Hide, "`and if the Lord should lengthen my days,
-I should be willing to hear a testimony for you,
+I should be willing to bear a testimony for you,
 as publicly as I have appeared against you.`"
 His wife then said, "`It is enough; what can be desired more?`"
 "`If,`" queried Whitehead, "`the Lord should not lengthen out thy days,
@@ -678,7 +678,7 @@ having perceived him to be much troubled in his mind, had asked him,
 if he would speak with some of the Quakers?
 and he smiting his hand on his breast, said, "`With all my soul.`"
 After G. Whitehead and his friends were gone, it being the seventh day of the week,
-he desired several times that he might live till morning, and might hear on that day,
+he desired several times that he might live till morning, and might bear on that day,
 viz. the first day of the week, a testimony for the truth,
 he had on that day so often opposed;
 yet he signified that he had found some ease to his spirit.
@@ -783,7 +783,7 @@ And as it was well known that the chief master of the town-school
 was displeased at the extravagant insolency of some of his scholars,
 so it was reported also, that he was forbidden to correct them for it;
 and that the college priests had set them on,
-and said they would hear them out in what they did;
+and said they would bear them out in what they did;
 for some of those brutish boys were choristers.
 Two friends went to the justices, Robert Simons and Thomas Simons,
 to acquaint them with the excessive abuses they met with.
@@ -837,7 +837,7 @@ who sat in the chair as judge of the court, stood up, and said to the jury,
 they worship God in spirit and truth;
 and we know their manner is to sit sighing and groaning,`" etc.
 The jury returning, and being asked by the court, "`Do you find it for the king,
-or for the appellant,`" answered, "`For the appellant.`"
+or for the appellant?`" answered, "`For the appellant.`"
 This so displeased the said justice Whaley, that he bid them go forth again.
 But one of the jurymen saying, they were agreed,
 and they had considered the thing very well, he thereupon fell into such a rage,
@@ -860,7 +860,7 @@ But this threat could not make them afraid;
 for at the next assizes the oaths being tendered them again, they continued in refusing,
 though they solemnly acknowledged allegiance to the king as supreme magistrate;
 and thereupon were remanded to close imprisonment, where Edward Rees, one of them,
-being above sixty years of age, and not able to hear the cold,
+being above sixty years of age, and not able to bear the cold,
 died about the height of the frost, not having been allowed the use of fire.
 
 Sometime before, it happened within the corporation of Pool, in Montgomeryshire,
@@ -952,8 +952,8 @@ This Paets having a strange opinion of the doctrine of the Quakers,
 had a good while ago wrote a letter^
 footnote:[To be found in the book called
 // lint-disable invalid-characters "æ"
-[.book-title]#Præstantium ac eruditorum virorum Epistolæ Ecclesiastique & Theologicæ.
-Amstelodami apud Franciscum Halman.# 1704.]
+[.book-title]#Præstantium ac eruditorum virorum Epistolæ Ecclesiasticæ & Theologicæ.
+Amstelodami apud Franciscum Halma.# 1704.]
 to Christian Hartzoeker, at Rotterdam, about their doctrine;
 and having afterwards discoursed with Barclay concerning
 the inward and immediate revelation of the Spirit of God,
@@ -1052,9 +1052,6 @@ And thereupon R. Barclay translated the said letter into English as follows:
 
 [.embedded-content-document.letter]
 --
-
-[.blurb]
-=== A brief and distinct solution of the argument which the Ambassador aforesaid useth against Robert Barclay`'s thesis, whereby he attempts to evince, that not the inward revelation of the Holy Spirit, but the outward by the Scripture, is the principal rule, and foundation of our faith: at least to us Europeans, who have the Scriptures.
 
 [.salutation]
 My Friend,
@@ -1171,7 +1168,7 @@ and that by way of a material object:
 even as when we see the person of Peter or Paul to our visive faculty immediately,
 yet not without the medium of that person concurring
 as a material object to produce that sight;
-while the light of the sun concurs, as the formal object of that visit or sight.
+while the light of the sun concurs, as the formal object of that vision or sight.
 So that when we livingly and spiritually know the
 history of the birth of Christ in the flesh;
 the inward revelation or illumination of God, which is like the sun`'s light,
@@ -1193,8 +1190,8 @@ for which see 1 Pet. 1:10-11. Now that which hath been may be.
 
 [.numbered]
 _Fourthly,_ This argument doth at most conclude,
-that we cannot know naturally any truth of fact, but by the relation of another without,
-us, or by the preception of the outward senses;
+that we cannot know naturally any truth of fact, but by the relation of another without
+us, or by the perception of the outward senses;
 because there are naturally in our minds no ideas concerning contingent truths,
 (and every truth of fact is a contingent truth,) as there are of necessary truths.
 This then proveth, that we cannot naturally know any contingent truth,
@@ -1374,7 +1371,7 @@ in wicked men from the sense of this wrath of God,
 which very much vexeth and tormenteth their minds;
 and nevertheless this grief hath no natural idea in us:
 for oftentimes wicked men feel not this sorrow; for God sometimes is, as it were, silent,
-while the wicked sin, as in Ps. 1.
+while the wicked sin, as in Ps. 50.
 
 All which things do most clearly demonstrate,
 that there are in men supernatural ideas of supernatural beings;
@@ -1384,7 +1381,7 @@ which raiseth up in us supernatural and spiritual senses,
 which by their nature are as distinguishable from the natural senses,
 whether inward or outward,
 as the natural senses are distinguished one from another by their specific difference.
-Of which spiritual senses the Scripture speaks frequently, as Heb. 5. and xiv.
+Of which spiritual senses the Scripture speaks frequently, as Heb. 5:14,
 where is spoken of the spiritual senses in general,
 by which the spiritual man hath the discerning of good and evil:
 which good is of a spiritual nature,
@@ -1757,6 +1754,9 @@ B+++.+++ F.
 Rotterdam, the 28th of March, 1678.
 
 --
+
+[.blurb]
+=== A brief and distinct solution of the argument which the Ambassador aforesaid useth against Robert Barclay`'s thesis, whereby he attempts to evince, that not the inward revelation of the Holy Spirit, but the outward by the Scripture, is the principal rule, and foundation of our faith: at least to us Europeans, who have the Scriptures.
 
 As to his argument, as it was transmitted to us,
 if he considers the strength and substance of it, thus it stands:

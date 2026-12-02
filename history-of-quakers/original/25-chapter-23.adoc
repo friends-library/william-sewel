@@ -26,7 +26,7 @@
 * The fruits of G. Fox`'s mission
 * I. Penington`'s relation concerning himself
 * Letter from J. Crook to I. Penington
-* Case of Susanna Withrow
+* Case of Susanna Whitrow
 * Singular convincements
 * Increase of the Society of Friends
 
@@ -156,7 +156,7 @@ John Batt, Jun.
 [.signed-section-signature]
 William Howard, _Witness_
 
-[.signed-section-context-close]
+[.signed-section-signature]
 Antrobus.
 
 --
@@ -672,7 +672,7 @@ because by his craftiness he endeavoured to set false
 colours on things that were really good,
 thereby to insinuate himself into favour with the episcopal party.^
 footnote:[N. B. This was written some years before I heard G. Keith was deceased.]
-And since some others suborned thereto did no omit also to render the Quakers odious,
+And since some others suborned thereto did not omit also to render the Quakers odious,
 as such that held inorthodox sentiments, these did not neglect to show in print,
 how they were injured and wronged.
 For now the old tale, that there were Popish emissaries among them,
@@ -867,7 +867,7 @@ and be of a sweet savour in the hearts of the righteous through ages.
 --
 
 With such a testimony it was,
-that Eleanor transmitted the memorial of her beloved consort to posterity.1697.
+that Eleanor transmitted the memorial of her beloved consort to posterity.
 
 Meeting in this year with no more remarkable occurrences, I pass over to 1697,
 in which a treaty of peace was concluded between England, France, and Holland,
@@ -1573,7 +1573,7 @@ that I might receive the pure sense and understanding of them, from and in the l
 and by the help of his Spirit.
 And what the Lord did bestow on me in that state,
 with thankfulness I remember before him at this very day: for he was then my God,
-and a pitier and a watcher over; though he had not pleased then to direct me,
+and a pitier and a watcher over me; though he had not pleased then to direct me,
 how to stay my mind upon him and abide with him.
 And then I was led, (indeed I was led,
 I did not run of myself,) into a way of separation from the worship of the world,
@@ -1892,7 +1892,7 @@ and being thus strengthened by mercy, she said to the Lord,
 I knocked hard, but none did open: for my sins stood like mountains,
 that I could not come near thee: I would fain have prayed to thee, but could not.
 Thus I lay several days and nights struggling for life, but could find none: and I said,
-'`There is no mercy for me:`' then I said, "`I will never leave thee; if I perish,
+'`There is no mercy for me:`' then I said, '`I will never leave thee; if I perish,
 I will perish here; I will never cease crying unto thee.`' And then I heard a voice say,
 '`Jacob wrestled all night before he obtained the blessing.`' Oh then thy word, O Lord,
 was strong to my soul: then my stony heart was broken to pieces,

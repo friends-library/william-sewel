@@ -73,7 +73,7 @@ and stop the mouths of the other, we thought it requisite to declare,
 about three years since, divers persons professing themselves Quakers,
 (of whose pernicious opinions and practices we had received intelligence
 from good hands from Barbados and England,) arrived at Boston,
-whose persons where only secured to be sent away the first opportunity,
+whose persons were only secured to be sent away the first opportunity,
 without censure or punishment, although their professed tenets,
 turbulent and contemptuous behaviour to authority,
 would have justified a severer animadversion;
@@ -379,7 +379,7 @@ and speaking against, one amongst the company said,
 To which Captain Oliver added, "`if you speak a word, I`'ll stop your mouth.`"
 Then W. Leddra being brought to the foot of the ladder, was pinioned,
 and as he was about to ascend the same, he took leave of his friend, E. Wharton,
-to whom he said, "`All that will be Christs`'s disciples, must take up the cross.`"
+to whom he said, "`All that will be Christ`'s disciples, must take up the cross.`"
 He standing upon the ladder, somebody said, "`William,
 have you any thing to say to the people?`"
 Thereupon he spoke thus, "`For the testimony of Jesus,
@@ -533,7 +533,7 @@ Hereupon Wenlock asked again,
 "`Then, (replied Wenlock,) you are gone beyond your bounds,
 and have forfeited your patent; and that is more than you can answer.
 Are you, (asked he,) subjects to the king, yea, or nay?`"
-"`What good will that do you,`" replied the secretary?
+"`What good will that do you?`" replied the secretary.
 "`If you are, (answered Wenlock,) say so; for in your petition to the king,
 you desire that he would protect you,
 and that you may be worthy to kneel amongst his loyal subjects.`"
@@ -628,7 +628,7 @@ were whipped through the town of Boston with twenty stripes apiece.
 
 Now though not long after an order came from the king, as will be said anon,
 whereby these persecutors were charged to desist from putting the Quakers to death,
-yet is seems they had got some scent of the king`'s displeasure,
+yet it seems they had got some scent of the king`'s displeasure,
 who had a mind to stop their bloody career:
 for having got a book written by George Bishop,
 containing a relation of the cruel persecution in New England,
@@ -1237,7 +1237,7 @@ ____
 The pope set up _you_
 to one
 in his pride, and it is pride which cannot bear _thou_ and _thee_ to one, but would have _you,_
-from the author of and their father in their pride, which must not have the word _thou,_
+from the author their father in their pride, which must not but have the word _thou,_
 which was before their father the pope was, which was God`'s language,
 and will stand when the pope is ended.
 
@@ -1297,7 +1297,7 @@ they were not in the same power and spirit, that the apostles were in.
 Thereupon he showed them how different their fruits and practices were,
 from the fruits and practices of the apostles.
 This so displeased the Jesuits, that one of them said, "`Ye are a company of dreamers.`"
-"`Nay,`" said G. Fox, "`ye are the dreamers, who dream ye are the apostles successors,
+"`Nay,`" said G. Fox, "`ye are the dreamers, who dream ye are the apostles`' successors,
 and yet confess, ye have not the same power and spirit, which the apostles were in.`"
 Then he began to tell them also, how they were led by an evil spirit;
 and that this spirit had induced them to pray by beads, and to images,
@@ -1476,7 +1476,7 @@ I could do no less than give thee an account of my present condition,
 remembering that to the first awakening of me to a sense of life,
 and of the inward principle, God was pleased to make use of thee as an instrument;
 so that sometimes I am taken with admiration,
-that it should come by such means as it did; that is say,
+that it should come by such means as it did; that is to say,
 that Providence should order thee to be my prisoner,
 to give me my first real sight of the Truth.
 It makes me many times to think of the jailer`'s conversion by the apostles.
@@ -1719,7 +1719,7 @@ and shall come to judgment, to judge both quick and dead.
 He further asked, how they did believe the resurrection: and they answered,
 that they believed that the just and the unjust should arise according to the Scriptures.
 Next he said, "`Do you believe in the saints, and pray to them?`"
-To which the answer was,`"We believe the communion of saints, but we do not pray to them,
+To which the answer was, "`We believe in the communion of saints, but we do not pray to them,
 but to God only, in the name of Jesus.`"
 His next question was, whether they did believe in the Catholic church:
 and they answered, they did believe the true church of Christ, "`but the word Catholic,
@@ -2010,7 +2010,7 @@ Then she asked what rule they had to burn those that could not join with them fo
 and he returned, "`St. Paul did worse, for he gave them to the devil:`" and further said,
 that they did judge all damned that were not of their faith.
 Then she objected to him several of the superstitious rites of the church of Rome,
-and mentioned also the forbidding of marriage, which, said she is a doctrine of devils,
+and mentioned also the forbidding of marriage, which, said she, is a doctrine of devils,
 according to the saying of the apostle.
 The friar being put to a nonplus, told her that St. Peter was the pope of Rome,
 and did build an altar there, and the pope was his successor,
@@ -2333,7 +2333,7 @@ and their friends in England had not been wanting
 in any thing that might procure their liberty.
 But the time for it was not yet come.
 The said captain, and the new English consul, endeavoured much to procure their liberty;
-but it was not in the magistrates power, for the inquisitor said,
+but it was not in the magistrates`' power, for the inquisitor said,
 he could not set them free, without an order from the pope.
 Yet Catharine and Sarah were brought into the court chamber,
 and the English consul asked them if they were willing to go back to England,
@@ -2630,9 +2630,9 @@ Nor cast me out of mind,
 Nor yet his mercy from me shut,
 As I could ever find.
 
-Infinite glory, laud, and praise.
+Infinite glory, laud, and praise,
 Be given to his name,
-Who hath made known in these our days.
+Who hath made known in these our days
 His strength and noble fame.
 
 Oh none is like unto the Lamb!

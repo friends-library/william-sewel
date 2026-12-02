@@ -13,7 +13,7 @@
 * Union of England and Scotland
 * Address of the Yearly Meeting on account of the Union
 * G. Whitehead and the Queen
-* Letter of Samuel Crisp a Clergy man turned Quaker
+* Letter of Samuel Crisp a Clergyman turned Quaker
 * Evan Jevan`'s account of his change
 * Address of the Quakers in London on account of the Queen`'s renewed promise to maintain toleration
 * Address of the Quakers on the peace between England and France
@@ -760,7 +760,7 @@ that Julius the centurion courteously entreated Paul, and gave him liberty to go
 // lint-disable invalid-characters
 footnote:[+++[+++Greek: Προς τους Φιλους: Pros tous Philous]
 // lint-disable invalid-characters
-and +++[+++Greek: ὁι Φιλοι: hoi Philoi], which is not his friends, or our friends,
+and +++[+++Greek: οἱ Φίλοι: hoi Philoi], which is not his friends, or our friends,
 as it is rendered, but the friends.]
 the friends, (for so the Greek hath it,) to refresh himself, and 3 Epist.
 John 14 we read, "`The friends salute thee; and greet the friends by name.`"
@@ -838,9 +838,9 @@ and endeavoured not to quench the Spirit in any.
 Thus she continued in a virtuous life to the end of her days.
 At Bristol she once fell so sick, that it was thought she was nigh death;
 and then she exhorted those that stood by, to prize their time,
-and to prepare for their latter end, as God said she, hath inclined me to do,
+and to prepare for their latter end, "`as God,`" said she, "`hath inclined me to do,
 so that I enjoy unspeakable peace here,
-with full assurance of eternal rest and felicity in the world to come.
+with full assurance of eternal rest and felicity in the world to come.`"
 
 But she recovered from this sickness; and when her dying hour came,
 which was in her dwelling place near Kendal, she was not less prepared, but said,
@@ -1491,7 +1491,7 @@ and therefore thinking that something might be gained by it,
 got witnesses to declare that the said justice had been in the meeting;
 and said afterwards in a boasting way to him, "`Now I have hooked you.`"
 To which the other replied,
-"`I will stand to it`" The bailiff then entered his suit
+"`I will stand to it.`" The bailiff then entered his suit
 in the name of one that lived thereabouts by charity.
 When the case was pleaded at the sessions, the judge, who was baron Salathiel Lovel,
 declared the meaning of the forementioned act to be thus,
@@ -1515,7 +1515,7 @@ the Quakers did not omit also to present an address; being as follows:
 --
 
 [.blurb]
-=== To Anne, Queen of Great Britain, ect. The humble Address of her Protestant dissenting subjects, called Quakers, met at our annual meeting in London, the 3rd day of the Fourth month, called June, 1713.
+=== To Anne, Queen of Great Britain, etc. The humble Address of her Protestant dissenting subjects, called Quakers, met at our annual meeting in London, the 3rd day of the Fourth month, called June, 1713.
 
 [.salutation]
 May it please the Queen,

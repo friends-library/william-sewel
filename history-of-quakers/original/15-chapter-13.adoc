@@ -39,7 +39,7 @@ either for frequenting meetings, or for denying to swear, etc.
 Many of these had been grievously beaten, or their clothes torn or taken away from them;
 and some were put into such stinking dungeons, that some great men said,
 they would not have put their hunting dogs there.
-Some persons were crowded full both of men and women,
+Some prisons were crowded full both of men and women,
 so that there was not sufficient room for all to sit down at once;
 and in Cheshire sixty-eight persons were in this manner locked up in a small room;
 an evident sign that they were a harmless people, that would not make any resistance,
@@ -303,7 +303,7 @@ in a very barbarous manner; which being done, the said wine-cooper was heard to 
 he would go and get a cup of sack, for these devils had even wearied him out:
 and yet he went to another meeting-place of these people,
 where he also behaved himself very wickedly; and being asked for his order,
-his answer was holding out his sword, this is my order.
+his answer was, holding out his sword, "`This is my order.`"
 Thus it seems he would ingratiate himself with Brown, who now being in favour at court,
 was knighted, and sometime after also chosen lord mayor of London;
 and by his furious behaviour,
@@ -889,7 +889,7 @@ that I may not suffer through my own ignorance of those advantages,
 which the laws of England afford me as an Englishman.
 
 Reader, I here give thee a brief account of my taking and imprisoning,
-that thou may the better judge what justice I had from the court aforesaid;
+that thou mayest the better judge what justice I had from the court aforesaid;
 which is as followeth.
 
 I being in John`'s street, London, about the 13th day of the Third month,
@@ -1012,11 +1012,9 @@ being here before you in this place, upon this occasion, as a delinquent already
 and therefore I desire the judgment of the court in this case,
 and that the statute may be read.
 
-[.discourse-part]
-_Judge._
 Then they took the statute-book, and consulted together upon it, and one said,
-we are the judges of this land, and do better understand our power than you do,
-and we do judge we may lawfully do it.
+"`We are the judges of this land, and do better understand our power than you do,
+and we do judge we may lawfully do it.`"
 
 [.discourse-part]
 _J+++.+++ C._ Is this the judgment of the court?
@@ -1028,7 +1026,7 @@ Yes.
 [.discourse-part]
 _J+++.+++ C._ I desire the statute to be read that empowers you
 to tender the oath to me upon this occasion in this place;
-for, __Vox audito perit, sed litera scripta manet,__^
+for, __Vox audita perit, sed litera scripta manet,__^
 footnote:[Words only spoken are lost; writing remains.]
 therefore let me hear it read.
 
@@ -1135,8 +1133,8 @@ before the judges and justices aforesaid: the indictment being read, the judge s
 --
 
 [.discourse-part]
-_Mr. Crook._
-You have heard your indictment, what say you?
+_Judge._
+Mr. Crook, you have heard your indictment, what say you?
 Are you guilty or not guilty?
 
 [.discourse-part]
@@ -1163,8 +1161,8 @@ and all this by your not answering, (guilty, or not guilty.) If you plead not gu
 you may be heard.
 
 [.discourse-part]
-_J+++.+++ C._ It is recorded in the statutes of the 28 Edw. 3. and 3.
-and 42 Edw. 3. and 3. in the words,
+_J+++.+++ C._ It is recorded in the statutes of the 28 Edw. 3. cap. 3.
+and 42 Edw. 3. cap. 3. in these words,
 No man is to be taken, or imprisoned, or be put to answer,
 without presentment before justices, or matter of record, or by due process,
 or writ original, according to the old law of the land;
@@ -1942,7 +1940,7 @@ præd. apud justicehall præd. in paroch. & warda præd. dco.
 // lint-disable invalid-characters "æ"
 die veneris vicesimo septimo die Junii, anno quarto decimo supradicto coram præfat.__
 Johe Frederick __milite, majore civitat.__
-London.`"
+London.
 Thoma Adams __milite & baronet,__ Rico`' Brown __milite & baronet,__ Rico`' Chiverton
 __armigero,^
 footnote:[This is error, for R. C. __arm.__
@@ -1986,7 +1984,8 @@ __præd. presen.
 existend.
 obtuler.
 (Anglice did tender)__ Johi Crook
-__nuper de__ London.
+__nuper de__ London,
+__generoso,__ Johi Bolton, __nuper de__ London,
 __aurifabro, et__ Isaac Gray __nuper de__ London.
 __generoso & eor.
 cuilibt separatim per se, (ad tunc existen.
@@ -2193,7 +2192,7 @@ This is enough to breed an infection among them.
 And this having been told by Sir William Turner, one of the sheriffs of London,
 he came into Newgate,
 and bidding the turnkey bring down the said prisoners to him in the press-yard,
-were he was, he ordered they should return to Bridewell, where they had been before.
+where he was, he ordered they should return to Bridewell, where they had been before.
 
 Now among these was a shabby fellow, who, to get victuals without working,
 had thrust himself among the Quakers, when they were taken at a meeting,
