@@ -57,7 +57,7 @@ which she answered by this following:
 --
 
 [.signed-section-context-open]
-Hereford, May 2, 1667.
+Herford, May 2, 1677.
 
 This, friend, will tell you that both your letters were very acceptable,
 together with your wishes for my obtaining those virtues which may make
@@ -183,7 +183,7 @@ For the parson had busied himself to persuade the
 vaught that it was his duty to suppress heresy:
 but the vaught made it appear that he had no mind to persecute for religion`'s sake.
 W+++.+++ Penn having now cleared his conscience, returned by way of Frankfort, Cologne, Cleves,
-etc. to Amsterdam, where at Cologne he received a letter from the princess Elizabeth,
+etc. to Amsterdam; while at Cologne he received a letter from the princess Elizabeth,
 in answer to that he had written to her from the Palatinate:
 the said letter was as followeth:
 
@@ -203,7 +203,7 @@ I can say little for myself, and can do nothing of myself;
 but I hope the Lord will conduct me in his time, by his way, to his end,
 and that I shall not shrink for his fire.
 I do long for it; and when he assures my ways,
-I hope he will give me power to hear the cross I meet therein;
+I hope he will give me power to bear the cross I meet therein;
 I am also glad to hear the journey hath been prosperous
 both in the constitutions of your bodies,
 to withstand the badness of the weather, and in the reception you had in Cassel,
@@ -211,7 +211,7 @@ Frankfort, and Chrisheim.
 Nothing surprised me there but the good old Dury,
 in whom I did not expect so much ingenuousness, having lately wrote a book, intitled,
 // lint-disable invalid-characters "é"
-_Le vêritable Chrétien,_ that doth speak in another way.
+_Le véritable Chrétien,_ that doth speak in another way.
 I wish to know what reception you have had at Fredericksburg,
 and if this find you at Cleves,
 I wish you might take an occasion to see the two pastors of Mulheim,
@@ -262,7 +262,7 @@ Can this be the way to heaven?
 Is this the way to glory?
 Are these followers of Christ?
 O no!
-O God where is thy little flock?
+O God, where is thy little flock?
 Where is thy little family that will live entirely to thee, that will follow thee?
 Make me one of that number.`"
 Then she told how being pricked to the heart, when she heard Labadie preach,
@@ -441,7 +441,7 @@ can defend your practice upon poor men so peaceable and inoffensive.
 Gamaliel will rise up in judgment against you, if you persevere in this course.
 Do not you help to fill the catalogue of persecutors: in much love I entreat you;
 but as becomes Christian men and true Protestants,
-leave men to their particular persuasions of affairs relative of the other world,
+leave men to their particular persuasions of affairs relative to the other world,
 which have no ill aspect on the affairs of this:
 but vice hath an evil consequence as to both: therefore punish vice,
 and affect truth and righteousness,
@@ -634,7 +634,7 @@ But where no other gospel is preached,
 than what hath been once delivered to the Christians
 by the first promulgators of the Christian religion,
 and where this is not done amongst heathens, but amongst Christians,
-or at least such as hear the name,
+or at least such as bear the name,
 there it cannot in justice be required to confirm this doctrine once more with miracles,
 the rather because, as hath been showed already,
 the doing of miracles may not always pass for an irrefragable
@@ -727,7 +727,7 @@ Let it prove and show its own excellency, that it is of God,
 and that it leadeth all that love it, to God.
 O that thou mayest be able to give an account with joy!
 
-I could not leave this country, and not testify the sentiments I hear in my mind,
+I could not leave this country, and not testify the sentiments I bear in my mind,
 of that humble and tender entertainment thou gavest us at thy court:
 the Lord Jesus reward thee: and surely he hath a blessing in store for thee.
 Go on, be steadfast, overcome, and thou shalt inherit.
@@ -846,7 +846,7 @@ for having been on his knees at prayer,
 which fine was laid upon four of them that were at the said meeting.
 
 At Frenchay in Gloucestershire, the justice, John Merideth,
-behaved himself exceedingly furious in disturbing the Quaker`'s meetings;
+behaved himself exceedingly furious in disturbing the Quakers`' meetings;
 for he himself did not only beat them, but more than once drew his knife to mark them,
 as he called it, had he not been restrained by his servants,
 who for all that could not prevent his taking some by the hair of the head,
@@ -1005,7 +1005,7 @@ but on a sudden he sunk down to the ground, and his daughter crying aloud,
 he seemed to look at her, and so died without more ado:
 but what was looked upon as a very strange thing, his corpse stunk so grievously,
 that none were willing to carry it,
-and the overseers of the poor were necessitated to hire four men to hear it to the grave.
+and the overseers of the poor were necessitated to hire four men to bear it to the grave.
 
 Far otherwise was the exit of Isaac Penington,
 an eminent minister and author among those called Quakers, and a man of an acute wit,
@@ -1015,7 +1015,7 @@ was so reached by the preaching of G. Fox, that he, who before that time,
 had contradicted the Quakers with his natural wisdom,
 now embraced their doctrine as truth, and did not stick to make public profession of it,
 for which he afterwards several times suffered imprisonments
-during the space many of years;
+during the space of many years;
 but he continued steadfast to the end without fainting, and died piously in October,
 at his house near Goodnestone in Kent,
 from whence his corpse was carried to Buckinghamshire, where he formerly lived,
@@ -1037,7 +1037,7 @@ the reader may take as follows.]
 --
 
 [.letter-heading]
-To Innocent XII. Pope of Rome, S.
+To Innocent XI. Pope of Rome, S.
 
 [.salutation]
 Great Prelate,
@@ -1145,7 +1145,7 @@ wherein the apostles were?
 [.numbered]
 5+++.+++ Have ye not degenerated from the ancient church,
 because ye suffer not the people to read the holy Scripture in their mother-tongue?
-For doth not the apostles say, "`And when this epistle is read amongst you,
+For doth not the apostle say, "`And when this epistle is read amongst you,
 cause that it be also read in the church of the Laodiceans,`" Col. 4:16,
 and elsewhere, "`I charge you by the Lord,
 that this epistle be read unto all the holy brethren,`" 1 Thess. 5:27. Yea,
@@ -1257,7 +1257,7 @@ should be persecuted and imprisoned, or punished by any carnal weapons?
 Tell us where any thing of this kind is contained,
 either in the four evangelical histories,
 or in the epistles written to the Christian Churches?
-"`Did ever Christ or his apostles go to the rope-makers to buy whips and halters,
+Did ever Christ or his apostles go to the rope-makers to buy whips and halters,
 to whip and hang men for dissenting from them as ye have done?
 Did they ever go to the blacksmiths to make chains, fetters, bolts and locks?
 Or to the gunsmiths to buy guns and muskets;
@@ -1408,7 +1408,7 @@ many whereof had been so grievously beaten and wounded
 because of their frequenting religious assemblies,
 that they died of their hurts and wounds.
 There came forth also a printed account of the unjust proceedings of the informers,
-and how at their instance, without a juridicial process,
+and how at their instance, without a juridical process,
 the accused were bereaved of their goods,
 the unlawfulness of which was plainly shown from the books of eminent lawyers.
 
@@ -1443,7 +1443,7 @@ But as to swearing and fighting, which in tenderness of conscience we cannot do,
 that we have suffered these many years for our conscientious refusal thereof.
 And now that the Lord hath brought you together, we desire you to relieve us,
 and free us from those sufferings: and that ye will not put upon us to do those things,
-which we have suffered so much and so long already for not doing?
+which we have suffered so much and so long already for not doing;
 for if you do, ye will make our sufferings and bonds stronger, instead of relieving us.
 
 [.signed-section-signature]
@@ -1499,7 +1499,7 @@ from the fortieth degree to the three and fortieth, with all the isles belonging
 the king gave to W. Penn, with full power to erect a new colony there, to sell lands,
 to create magistrates, to make laws, not contrary to the laws of England,
 and power to pardon crimes: and in the patent,
-the king declared that this tract of land henceforth should hear the name of Pennsylvania.
+the king declared that this tract of land henceforth should bear the name of Pennsylvania.
 This favour of the king, William Penn chiefly owed, I think, to James, then duke of York,
 who being chief admiral of England, sir William Penn, the father, on his dying bed,
 desired him to protect his son against his enemies, who, because of his religion,
@@ -1553,7 +1553,7 @@ they were sold to any one that would but bid some money, how little soever:
 for what was wanting of the fine was taken anew from the fined person,
 and so they did here also; for they broke open his counting-house, sought for money,
 and took away his ledger, journal, cash-book, and other books and accounts,
-besides many household goods; and several chambers were rifled, though the wife,
+besides many household goods; and several chambers were rifled, though the wife
 of the said Marsh lay in child-bed at that time.
 The chief actors of these insolencies were the sheriff John Knight,
 and John Helliar an attorney, who, with his companions Lugg, Tilley, Casse, Patrick,
@@ -1884,7 +1884,7 @@ husband, tender children, parents, and outward possessions, liberty, and life,
 before you deny the testimony of my name before the sons of men.
 Oh! you dear and tender children, who love not your lives unto death this day,
 that you may furnish a good testimony for the glory of my name, saith the Lord God;
-lift up you heads in the light of my covenant, and believe in my name,
+lift up your heads in the light of my covenant, and believe in my name,
 for I am near unto you, saith the mighty God of safety;
 and let not any weight or burden lie upon you: for I will be more than husband to wife,
 and more than wife to husband, or parents to children, or children to parents; yea,
@@ -2050,7 +2050,7 @@ I have often wondered how Wilkinson, Harris, and Keith,
 (all of whom I have known,) could apostatize to such a degree as they did:
 but yet this is not so exceeding strange as some may think it to be;
 for we find on record, that even in the primitive apostolical church,
-was an Alexander the coppersmith, and Hymeneus and Philletus,
+was an Alexander the coppersmith, and Hymeneus and Philetus,
 who made shipwreck of the faith, and caused a rent, insomuch that it is said,
 their words would eat as did a canker.
 
@@ -2162,7 +2162,7 @@ who is the sovereign Lord of all, and King in men`'s consciences.
 
 Therefore we humbly entreat thee, O king, in princely justice, Christian charity,
 and compassion, to open our prison doors, and take off our bonds,
-where the innocent and oppressed in thy land, that fear God, and, in conversation,
+relieve the innocent and oppressed in thy land, that fear God, and, in conversation,
 truly honour the king; and suffer not the ruin of such as are quiet in the land,
 the widow and the fatherless for their peaceable consciences,
 to lie at the door of a prince professing the tender and compassionate religion of Christ.

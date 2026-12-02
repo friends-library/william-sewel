@@ -37,14 +37,14 @@ as John was; and whether they had the same spirit and power, that the apostles h
 They said they had not.
 Then he asked them, how many powers there are.
 Whether there are any more than the power of God, and the power of the devil;
-and they said, there was not any power than those two.
+and they said, there was not any power but those two.
 Then said G. Fox, "`If you have not the power of God, that the apostles had,
 then you act by the power of the devil.`"
 And his speaking was of such effect,
 that many substantial people were convinced that night.
 Next morning when he was passing away,
 the Baptists began to shake the dust from off their feet after him.
-"`What, said he, in the power of darkness?
+"`What,`" said he, "`in the power of darkness?
 We who are in the power of God, shake off the dust of our feet against you.`"
 
 Leaving Dorchester, he came to Weymouth, where, inquiring after the sober people,
@@ -457,7 +457,7 @@ and offered himself body for body, to lie in Doomsdale prison in his stead,
 if he would take him, and let G. Fox go at liberty.
 But Cromwell said he could not do it, for it was contrary to law:
 and turning to those of his counsel, "`Which of you,`" quoth he,
-"`would do so much for me, if I were in the same condition?'`
+"`would do so much for me, if I were in the same condition?`"
 
 Thus G. Fox continued in prison,
 and it was yet a good while before he and his fellow-prisoners were released.
@@ -502,7 +502,7 @@ you may do with me as the Lord shall give you leave,
 or leave me under the power of your hands to do;
 no law of equity condemning any man before he be heard,
 especially when he speaks on so high an account as from the God of heaven himself,
-though to such as are no less than God`'s under him here on earth.`"
+though to such as are no less than gods under him here on earth.`"
 
 Scarce had he spoken thus much, but some cried, "`A Quaker, a Quaker; keep him down,
 he shall not speak:`" yet the protector and the parliament-men were still and quiet.
@@ -798,11 +798,11 @@ openly in their preaching, and thus to disturb the meetings:^
 footnote:[These women`'s practice we may suppose to be somewhat
 like that which gave occasion to the apostle Paul to say,
 "`Let your women keep silence in the churches,
-for it is not permitted unto them to speak.`" 1 Cor. 19:34.
+for it is not permitted unto them to speak.`" 1 Cor. 14:34.
 This prohibition of speaking, must be voluntary discourse,
 by way of reasoning or disputing, and not when they had an immediate impulse,
 or concern to prophesy; for the apostle in the same epistle,
-has defined prophesy to be speaking unto "`Men to edification, exhortation,
+has defined prophecy to be speaking unto "`Men to edification, exhortation,
 and comfort.`"
 chap.
 14:3. And has also chap.
@@ -968,7 +968,7 @@ to see the said judgment put in execution.
 By some it was questioned whether that was a sufficient warrant,
 unless the protector concurred in the matter; but he seemed unwilling to meddle with it.
 The thing being thus far agreed upon, J. Nayler was brought up to the bar;
-and when the speaker, sir Thomas Waddrington,
+and when the speaker, sir Thomas Widdrington,
 was about to pronounce the aforementioned sentence,
 Nayler said he did not know his offence.
 To which the speaker returned, he should know his offence by his punishment.
@@ -1164,7 +1164,7 @@ footnote:[He was sent to Bristol, and there whipped from the middle of Thomas st
 over the bridge, up High street, to the middle of Broad street,
 all which he bore with wonderful patience, as related by an eye-witness,
 and then sent by Tower lane the back way to Newgate,
-and from thence returned to Bridewell, London, according to the sentence.__--J. W.__)]
+and from thence returned to Bridewell, London, according to the sentence.__--J. W.__]
 but by a letter of one Richard Snead, an ancient man of about eighty years,
 I have understood that Nayler had written a letter to the magistrates of Bristol,
 wherein he had disapproved, and penitently condemned, his carriage there.^
@@ -1404,7 +1404,7 @@ and darkness was above, my adversary so prevailed,
 that all things were turned and perverted against my right seeing, hearing,
 or understanding; only a secret hope and faith I had in my God, whom I had served,
 that he would bring me through it, and to the end of it,
-and that I should again see the day of my redemption from under, it all;
+and that I should again see the day of my redemption from under it all;
 and this quieted my soul in my greatest tribulation.
 
 --
@@ -1455,7 +1455,7 @@ When the mouths of lions roared against me, and fear took hold of my soul in the
 then I called upon thee in the night, and my cries were strong before thee daily;
 who answeredst me from thy habitation, and deliveredst me from thy dwelling-place;
 saying, I will set thee above all thy fears,
-and lift up thy feet above the head of oppression, I believed, and was strengthened,
+and lift up thy feet above the head of oppression; I believed, and was strengthened,
 and thy word was salvation.
 Thou didst fight on my part when I wrestled with death;
 and when darkness would have shut me up, then thy light shone about me,
@@ -1726,8 +1726,14 @@ I am willing to confess the offence, that God`'s love may arise in all hearts, a
 if it be his will, who only can remove what stands in the way;
 and nothing thereof do I intend to cover: God is witness herein.
 
+--
+
+[.offset]
 He also writ several other confessions of his faults about this time, in one of which,
 amongst others, I find these words:
+
+[.embedded-content-document.letter]
+--
 
 And concerning you, the tender plants of my Father, who have suffered through me,
 or with me, in what the Lord hath suffered to be done with me,

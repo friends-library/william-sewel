@@ -400,7 +400,7 @@ and his eternal happiness in that which is to come.
     </tr>
     <tr>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">Loncolnshire</p>
+        <p class="tableblock">Lincolnshire</p>
       </td>
       <td class="tableblock halign-left valign-top">
         <p class="tableblock">12</p>
@@ -483,7 +483,7 @@ and his eternal happiness in that which is to come.
         <p class="tableblock">Oxon</p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">7</p>
+        <p class="tableblock">17</p>
       </td>
     </tr>
     <tr>
@@ -635,7 +635,7 @@ and his eternal happiness in that which is to come.
         <p class="tableblock">Herefordshire</p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">18</p>
+        <p class="tableblock">1</p>
       </td>
     </tr>
     <tr>
@@ -1118,7 +1118,7 @@ What his aim was, I am not to investigate, for he never attained to it.
 In the meanwhile he made persecution generally to cease, not only in England,
 but also in other places of his dominions:
 for having heard that the Quakers in the isle of Barbados, in the West Indies,
-were very much molested, because for conscience-sake they could not hear arms,
+were very much molested, because for conscience-sake they could not bear arms,
 he ordered some of the members of his council to write the following letter:
 
 [.embedded-content-document.letter]
@@ -1349,10 +1349,10 @@ Then his son`'s eldest daughter coming near, he said, "`Is this Patience?`"
 And after kissing the other four of his son`'s children, he laid his hands upon them,
 and blessed them.
 His apothecary that attended him coming also near, he took him by the hand, and said,
-"`Thou wilt hear me witness,
+"`Thou wilt bear me witness,
 that in all this exercise I have not been curious to tamper nor to pamper the flesh.`"
 To which the apothecary said, "`Sir,
-I can hear witness that you have always minded the better and more substantial part;
+I can bear witness that you have always minded the better and more substantial part;
 and I rejoice to see the blessed end the Lord is bringing you to.`"
 To this the sick man replied, "`Bear a faithful and true witness:
 yet it is the life of righteousness, the life of righteousness it is,
@@ -2092,14 +2092,14 @@ desired that the meetinghouse of the Quakers might be given to the town,
 to make a work-house of for the poor.
 "`But,`" said she, "`this is like Judas, who,
 when the woman came with an alabaster box of very precious spikenard, said,
-"`Why was this waste made?
-Why was not this ointment sold, and the money given to the poor?`"
+'`Why was this waste made?
+Why was not this ointment sold, and the money given to the poor?`'
 But the scripture saith, that this he said, not that he cared for the poor,
 but because he was a thief, and had the bag.
 Thus the priest made it appear by what he did,
 that he was not a true minister of the gospel; for he came short of the works of the law,
-which saith, "`Thou shalt not covet thy neighbour`'s house,
-nor any thing that is thy neighbour`'s.`" And Christ commands to do unto men,
+which saith, '`Thou shalt not covet thy neighbour`'s house,
+nor any thing that is thy neighbour`'s.`' And Christ commands to do unto men,
 what we would have them to do to us;
 by which it is plain that such doings are contrary to the law and the gospel.
 Those now who will have such blind sleepy watchmen to be their teachers,
@@ -2243,7 +2243,7 @@ saying but little in justification of himself,
 till at length he made a return to a letter sent by one who seriously begged of him
 to give an answer to those accusations that had been forged in prejudice of his reputation.
 In this paper he ascribed his free access to the king, partly to the relation his father,
-as admiral, and to the service of the said king, and who was then duke of York,
+as admiral, had to the service of the said king, who was then duke of York,
 and high admiral of England;
 and his special favour also in releasing him out of the tower of London in the year 1669.
 To this he added, "`My father`'s humble request to him, upon his deathbed, was,
@@ -2694,7 +2694,7 @@ let us be nothing in our own eyes, that we may be all in him, and receive of his
 Now I commend you to God`'s witness,
 that you may remember what hath been spoken among you; but consider,
 if you do not hearken to it, it will follow you, and be a plague to you to all eternity;
-if you will not yield up ourselves to Christ this day that burns like an oven,
+if you will not yield up yourselves to Christ this day that burns like an oven,
 this fire you must dwell with when out of the body,
 there will be no quenching of this fire forever; but if you be so wise for your souls,
 as to resign yourselves up to Christ, and come to him as little children,

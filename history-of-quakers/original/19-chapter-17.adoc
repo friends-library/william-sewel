@@ -19,8 +19,7 @@
 * Story of G. Fox having turned Presbyterian
 * Marriage of G. Fox
 * Margaret Fox in prison
-* Second Conventicle
-* Act
+* Second Conventicle Act
 * Informers
 * Illness of G. Fox
 
@@ -35,7 +34,7 @@ he once went to a meeting of those called Quakers, which being disturbed, he,
 though finely clothed as a young gentleman, and wearing a great perriwig,
 was with others carried from thence to prison, where by his fellow prisoners,
 he was more confirmed in that doctrine which he already apprehended to be truth.
-But when it come to be known that he was the son of Admiral Penn, he was soon released.
+But when it came to be known that he was the son of Admiral Penn, he was soon released.
 This change did not a little grieve his father,
 who intended to have trained him up for the court;
 but now saw his eldest son in the early part,
@@ -93,7 +92,7 @@ what it is that bringeth salvation in your church,`" To this the Roman Catholic 
 "`A good life:`" "`And nothing else?`"
 said G. Fox.
 "`Yes,`" replied the other, "`good works.`"
-"`Is this your doctrine and principle,`" said G. Fox.
+"`Is this your doctrine and principle?`" said G. Fox.
 "`Yes,`" said he.
 Then G. Fox replied, "`Neither thou nor the pope, nor any of the Papists know,
 what it is that brings salvation.`"
@@ -138,7 +137,7 @@ But if thou triest our friends, they cannot swear for their own goods.
 Therefore when thou puttest the oath of allegiance to any of them,
 ask them whether they can swear in any other case; as for their cow or horse?
 Which if they be really of us, they cannot do,
-though they can hear witness to the truth.`"
+though they can bear witness to the truth.`"
 Then G. Fox gave him a relation of a trial in Berkshire,
 viz. "`A thief having stolen two beasts from one of those called Quakers, was imprisoned;
 but somebody having informed the judge, that the man that prosecuted was a Quaker,
@@ -324,7 +323,7 @@ Whitehead and those with him denying this as an unscriptural doctrine,
 Vincent framed this syllogism.
 
 [.syllogism]
-* There are Three that hear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.
+* There are Three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.
 * These are either three manifestations, three operations, three substances, or three somethings else besides subsistences.
 * But they are not three manifestations, three operations, three substances, nor three any things else besides subsistences.
 * Ergo, "`Three subsistences.`"
@@ -463,7 +462,7 @@ yet he was not afraid of danger, but always valiant; and continued in an unmarri
 that so he might more freely labour in the heavenly harvest,
 and many were converted by his ministry.
 He lived to see the desire of his heart accomplished;
-for when first he was raised up to true goodliness,
+for when first he was raised up to true godliness,
 being under the sense of his former transgressions, he cried to the Lord for deliverance,
 and said with David, "`If thou, O God, wilt help me thoroughly,
 then will I teach transgressors thy ways, and sinners shall be converted unto thee.`"
@@ -992,7 +991,7 @@ to him or them respectively made of such offence,
 either by confession of the party, or oath of two witnesses;
 (3) (which oath the said justice and justices of the peace,
 and chief magistrate respectively,
-are hereby empowered and required to administer,) or be
+are hereby empowered and required to administer,) or by
 notorious evidence and circumstance of the fact,
 to make a record of every such offence under his or their hands and seals respectively:
 which record so made, as aforesaid,
@@ -1025,7 +1024,7 @@ and overseers of the poor respectively,
 are hereby authorized and required to levy the same accordingly,
 having first received a warrant under the hands and seals of the said justice, justices,
 or chief magistrate respectively, so to do; (4) the said monies so to be levied,
-to be forthwith delivered the same justice, justices, or chief magistrate,
+to be forthwith delivered to the same justice, justices, or chief magistrate,
 and by him or them to be distributed,
 the one third part thereof to the use of the king`'s majesty, his heirs and successors,
 to be paid to the high sheriff of the county for the time being, in manner following;
@@ -1335,7 +1334,7 @@ if possible, to moderate the government not to put the same in execution.
 Nevertheless, being also sensible that a great storm hung over the heads of friends,
 he also wrote an epistle to them, to exhort them to faithfulness,
 and to encourage them to stand fast in their testimony,
-and hear with Christian patience the suffering that was come upon them.
+and bear with Christian patience the suffering that was come upon them.
 Now the First-day that this law took place,
 he went to the meeting of friends at Gracechurch-street in London;
 but being come to the place, he found the street full of people,
@@ -1457,7 +1456,7 @@ that their blood ran along the ground,
 and the informers were so very eager to hunt after their prey,
 that they informed of meetings when there was none.
 Amongst others, this following was an instance.
-A Droitwitch, John Cartwright came to a friend`'s house there,
+At Droitwitch, John Cartwright came to a friend`'s house there,
 who sitting down to supper, he prayed before they ate, which being heard by an informer,
 the room being next to the street,
 he thereupon went immediately and informed that there was a meeting in the house,
